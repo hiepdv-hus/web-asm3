@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* Menu đầu trang */
+header {
+    background-color: #4bb5e9;
+    padding: 8px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-links a {
+    text-decoration: none;
+    background-color: black;
+    padding: 8px 16px;
+    margin-left: 10px;
+    color: white;
+    border-radius: 8px;
+}
+
+/* Nội dung chính */
+/* Banner */
+.banner {
+    background-color: #cbf7ff;
+}
+
+.banner-layout {
+    display: grid;
+    grid-template-columns: 1fr .8fr;
+    align-items: center;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin: 16px 0;
+    padding: 16px 0;
+}
+
+.articles-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.article-card {
+    width: 100%;
+    height: 300px;
+    background: ghostwhite;
+    border-radius: 16px;
+}
+
+.faq {
+    background-color: #e6f4f1;
+}
+
+.faq-input {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+/* màn hình table */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    body {
+        background-color: yellow;
+    }
+
+    .articles-layout {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* màn hình mobile */
+@media screen and (max-width: 767px) {
+    body {
+        background-color: red;
+    }
+
+    .articles-layout {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .banner-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 16px;
+    }
+}
